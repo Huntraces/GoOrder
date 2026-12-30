@@ -1,0 +1,666 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+
+  <!--
+    ═══════════════════════════════════════════════════════════════
+    SITEMAP — goorder.in
+    QR Code Ordering | Restaurant Management | Billing System
+    Generated: 2026-06-07
+    ═══════════════════════════════════════════════════════════════
+  -->
+
+  <!-- ══════════════════════════════════════════════════ -->
+  <!--  SECTION 1: HOMEPAGE                              -->
+  <!--  Priority: 1.0  —  Highest                        -->
+  <!-- ══════════════════════════════════════════════════ -->
+  <url>
+    <loc>https://goorder.in/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://goorder.in/" />
+    <lastmod>2026-06-07</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://goorder.in/assets/goorderX-B9BQqid7.png</image:loc>
+      <image:title>GoOrder — QR Code Ordering &amp; Restaurant Management Platform</image:title>
+      <image:caption>India's leading QR code ordering and restaurant billing system. Digital menu, online payments, and kitchen display.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://goorder.in/assets/goorderbg-C4mBrkrC.mp4</image:loc>
+      <image:title>GoOrder Hero Background</image:title>
+      <image:caption>GoOrder premium restaurant technology platform</image:caption>
+    </image:image>
+  </url>
+
+  <!-- ══════════════════════════════════════════════════ -->
+  <!--  SECTION 2: CORE WEBSITE PAGES                    -->
+  <!--  Priority: 0.9  —  Very High                      -->
+  <!-- ══════════════════════════════════════════════════ -->
+  <url>
+    <loc>https://goorder.in/features</loc>
+    <lastmod>2026-06-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://goorder.in/assets/goorderX-B9BQqid7.png</image:loc>
+      <image:title>GoOrder Features — QR Menu, Payments, KDS, Analytics</image:title>
+      <image:caption>Complete restaurant management features including QR code ordering, digital payments, and kitchen display system.</image:caption>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://goorder.in/pricing</loc>
+    <lastmod>2026-06-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://goorder.in/assets/goorderX-B9BQqid7.png</image:loc>
+      <image:title>GoOrder Pricing — Free &amp; Affordable Plans</image:title>
+      <image:caption>Affordable restaurant management software pricing. Free starter plan available.</image:caption>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://goorder.in/contact</loc>
+    <lastmod>2026-06-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://goorder.in/about</loc>
+    <lastmod>2026-06-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://goorder.in/offers</loc>
+    <lastmod>2026-06-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <!-- ══════════════════════════════════════════════════ -->
+  <!--  SECTION 3: AUTH &amp; ONBOARDING PAGES               -->
+  <!--  Priority: 0.6                                    -->
+  <!-- ══════════════════════════════════════════════════ -->
+  <url>
+    <loc>https://goorder.in/admin/login</loc>
+    <lastmod>2026-06-07</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+
+  <url>
+    <loc>https://goorder.in/admin/register</loc>
+    <lastmod>2026-06-07</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <!-- ══════════════════════════════════════════════════ -->
+  <!--  SECTION 4: LEGAL &amp; COMPANY PAGES                -->
+  <!--  Priority: 0.3                                    -->
+  <!-- ══════════════════════════════════════════════════ -->
+  <url>
+    <loc>https://goorder.in/privacy</loc>
+    <lastmod>2026-06-07</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+
+  <url>
+    <loc>https://goorder.in/terms</loc>
+    <lastmod>2026-06-07</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+
+  <url>
+    <loc>https://goorder.in/refund</loc>
+    <lastmod>2026-06-07</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+
+  <url>
+    <loc>https://goorder.in/careers</loc>
+    <lastmod>2026-06-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.3</priority>
+  </url>
+
+  <!-- ══════════════════════════════════════════════════ -->
+  <!--  SECTION 5: QR MENU &amp; DIGITAL MENU FEATURES        -->
+  <!--  Priority: 0.8  —  Core Business                   -->
+  <!-- ══════════════════════════════════════════════════ -->
+  <url>
+    <loc>https://goorder.in/features/qr-menu</loc>
+    <lastmod>2026-06-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://goorder.in/assets/image%20copy%202-Bs5i9f9d.png</image:loc>
+      <image:title>QR Code Menu for Restaurants</image:title>
+      <image:caption>Digital QR menu — guests scan and order from their phone. No app needed.</image:caption>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://goorder.in/features/digital-menu</loc>
+    <lastmod>2026-06-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://goorder.in/features/online-ordering</loc>
+    <lastmod>2026-06-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://goorder.in/features/table-ordering</loc>
+    <lastmod>2026-06-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://goorder.in/features/contactless-ordering</loc>
+    <lastmod>2026-06-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://goorder.in/features/digital-payments</loc>
+    <lastmod>2026-06-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://goorder.in/features/billing-system</loc>
+    <lastmod>2026-06-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://goorder.in/features/restaurant-billing-software</loc>
+    <lastmod>2026-06-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://goorder.in/features/kitchen-display-system</loc>
+    <lastmod>2026-06-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://goorder.in/features/table-management</loc>
+    <lastmod>2026-06-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://goorder.in/features/pos-system</loc>
+    <lastmod>2026-06-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://goorder.in/assets/image%20copy%205-CXEhrylY.png</image:loc>
+      <image:title>Restaurant POS System — Point of Sale Terminal</image:title>
+      <image:caption>Powerful POS terminal for restaurants with order management and payment processing.</image:caption>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://goorder.in/features/restaurant-analytics</loc>
+    <lastmod>2026-06-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://goorder.in/features/staff-management</loc>
+    <lastmod>2026-06-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://goorder.in/features/reservation-system</loc>
+    <lastmod>2026-06-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://goorder.in/features/multi-venue</loc>
+    <lastmod>2026-06-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://goorder.in/features/waiter-request</loc>
+    <lastmod>2026-06-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://goorder.in/features/delivery-management</loc>
+    <lastmod>2026-06-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://goorder.in/features/floor-plan</loc>
+    <lastmod>2026-06-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://goorder.in/features/qr-code-generator</loc>
+    <lastmod>2026-06-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://goorder.in/features/upi-payment</loc>
+    <lastmod>2026-06-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- ══════════════════════════════════════════════════ -->
+  <!--  SECTION 6: SOLUTIONS BY RESTAURANT TYPE          -->
+  <!--  Priority: 0.7                                    -->
+  <!-- ══════════════════════════════════════════════════ -->
+  <url><loc>https://goorder.in/solutions</loc><lastmod>2026-06-07</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://goorder.in/solutions/restaurant</loc><lastmod>2026-06-07</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://goorder.in/solutions/cafe</loc><lastmod>2026-06-07</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://goorder.in/solutions/bar</loc><lastmod>2026-06-07</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://goorder.in/solutions/fast-food</loc><lastmod>2026-06-07</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://goorder.in/solutions/qsr</loc><lastmod>2026-06-07</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://goorder.in/solutions/fine-dining</loc><lastmod>2026-06-07</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://goorder.in/solutions/casual-dining</loc><lastmod>2026-06-07</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://goorder.in/solutions/food-truck</loc><lastmod>2026-06-07</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://goorder.in/solutions/dark-kitchen</loc><lastmod>2026-06-07</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://goorder.in/solutions/ghost-kitchen</loc><lastmod>2026-06-07</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://goorder.in/solutions/cloud-kitchen</loc><lastmod>2026-06-07</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://goorder.in/solutions/pop-up</loc><lastmod>2026-06-07</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://goorder.in/solutions/hotel</loc><lastmod>2026-06-07</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://goorder.in/solutions/dhaba</loc><lastmod>2026-06-07</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://goorder.in/solutions/pizzeria</loc><lastmod>2026-06-07</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://goorder.in/solutions/ice-cream-parlor</loc><lastmod>2026-06-07</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://goorder.in/solutions/bakery</loc><lastmod>2026-06-07</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://goorder.in/solutions/catering</loc><lastmod>2026-06-07</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://goorder.in/solutions/pub</loc><lastmod>2026-06-07</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://goorder.in/solutions/brewery</loc><lastmod>2026-06-07</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://goorder.in/solutions/rooftop-restaurant</loc><lastmod>2026-06-07</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://goorder.in/solutions/family-restaurant</loc><lastmod>2026-06-07</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+
+  <!-- ══════════════════════════════════════════════════ -->
+  <!--  SECTION 7: LOCATION PAGES  (India Cities)        -->
+  <!--  Priority: 0.6  —  Local SEO                      -->
+  <!-- ══════════════════════════════════════════════════ -->
+  <url><loc>https://goorder.in/locations</loc><lastmod>2026-06-07</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://goorder.in/locations/mumbai</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://goorder.in/locations/pune</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://goorder.in/locations/delhi</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://goorder.in/locations/bangalore</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://goorder.in/locations/hyderabad</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://goorder.in/locations/chennai</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://goorder.in/locations/kolkata</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://goorder.in/locations/ahmedabad</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://goorder.in/locations/jaipur</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://goorder.in/locations/surat</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://goorder.in/locations/lucknow</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://goorder.in/locations/kanpur</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://goorder.in/locations/nagpur</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://goorder.in/locations/patna</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://goorder.in/locations/indore</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://goorder.in/locations/bhopal</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://goorder.in/locations/vadodara</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://goorder.in/locations/visakhapatnam</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://goorder.in/locations/kochi</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://goorder.in/locations/chandigarh</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://goorder.in/locations/thane</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://goorder.in/locations/navi-mumbai</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://goorder.in/locations/nashik</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://goorder.in/locations/aurangabad</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://goorder.in/locations/solapur</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://goorder.in/locations/kolhapur</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://goorder.in/locations/amravati</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://goorder.in/locations/agra</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://goorder.in/locations/varanasi</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://goorder.in/locations/meerut</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://goorder.in/locations/rajkot</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://goorder.in/locations/guwahati</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://goorder.in/locations/trivandrum</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://goorder.in/locations/coimbatore</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://goorder.in/locations/madurai</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://goorder.in/locations/mangalore</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://goorder.in/locations/udaipur</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://goorder.in/locations/goa</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://goorder.in/locations/jodhpur</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://goorder.in/locations/ranchi</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://goorder.in/locations/jabalpur</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://goorder.in/locations/gwalior</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://goorder.in/locations/shimla</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://goorder.in/locations/dehradun</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://goorder.in/locations/srinagar</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://goorder.in/locations/jammu</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://goorder.in/locations/hubli</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://goorder.in/locations/mysore</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://goorder.in/locations/dharamshala</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://goorder.in/locations/shirdi</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://goorder.in/locations/shillong</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+
+  <!-- ══════════════════════════════════════════════════ -->
+  <!--  SECTION 8: BLOG &amp; RESOURCES                      -->
+  <!--  Priority: 0.5                                    -->
+  <!-- ══════════════════════════════════════════════════ -->
+  <url><loc>https://goorder.in/blog</loc><lastmod>2026-06-07</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://goorder.in/blog/qr-code-ordering-guide</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://goorder.in/blog/restaurant-management-software</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://goorder.in/blog/restaurant-billing-system</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://goorder.in/blog/digital-menu-for-restaurants</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://goorder.in/blog/contactless-ordering-benefits</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://goorder.in/blog/how-qr-code-ordering-works</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://goorder.in/blog/restaurant-pos-system-india</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://goorder.in/blog/kitchen-display-system-benefits</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://goorder.in/blog/upi-payment-restaurant</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://goorder.in/blog/restaurant-table-management</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://goorder.in/blog/online-food-ordering-system</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://goorder.in/blog/restaurant-automation-tools</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://goorder.in/blog/food-tech-trends-2026</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://goorder.in/blog/start-restaurant-business</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://goorder.in/blog/restaurant-marketing-tips</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://goorder.in/blog/customer-experience-restaurant</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://goorder.in/blog/restaurant-cost-saving-tips</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://goorder.in/blog/qr-menu-vs-traditional-menu</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://goorder.in/blog/self-service-kiosk-restaurant</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://goorder.in/blog/restaurant-analytics-dashboard</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://goorder.in/blog/why-qr-ordering-is-future</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://goorder.in/blog/food-ordering-app-vs-qr-code</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://goorder.in/blog/restaurant-staff-management</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://goorder.in/blog/increase-restaurant-revenue</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://goorder.in/blog/best-restaurant-software-india</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://goorder.in/blog/restaurant-technology-stack</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://goorder.in/blog/ghost-kitchen-management</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://goorder.in/blog/cloud-kitchen-ordering-system</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://goorder.in/blog/fine-dining-technology</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+
+  <!-- ══════════════════════════════════════════════════ -->
+  <!--  SECTION 9: FAQ PAGES                             -->
+  <!--  Priority: 0.4                                    -->
+  <!-- ══════════════════════════════════════════════════ -->
+  <url><loc>https://goorder.in/faq</loc><lastmod>2026-06-07</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://goorder.in/faq/qr-ordering</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://goorder.in/faq/restaurant-billing</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://goorder.in/faq/digital-menu-setup</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://goorder.in/faq/payment-integration</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://goorder.in/faq/kitchen-display</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://goorder.in/faq/table-management</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://goorder.in/faq/restaurant-pos</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://goorder.in/faq/multi-venue-management</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://goorder.in/faq/delivery-integration</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://goorder.in/faq/staff-management</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://goorder.in/faq/restaurant-analytics</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://goorder.in/faq/reservation-system</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://goorder.in/faq/online-ordering</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://goorder.in/faq/security-privacy</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://goorder.in/faq/getting-started</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://goorder.in/faq/troubleshooting</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://goorder.in/faq/account-billing</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://goorder.in/faq/restaurant-setup-guide</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://goorder.in/faq/menu-upload-guide</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
+
+  <!-- ══════════════════════════════════════════════════ -->
+  <!--  SECTION 10: USE CASES                            -->
+  <!--  Priority: 0.5                                    -->
+  <!-- ══════════════════════════════════════════════════ -->
+  <url><loc>https://goorder.in/use-cases</loc><lastmod>2026-06-07</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://goorder.in/use-cases/qr-code-table-ordering</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://goorder.in/use-cases/contactless-dining</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://goorder.in/use-cases/restaurant-automation</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://goorder.in/use-cases/reduce-wait-times</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://goorder.in/use-cases/increase-table-turnover</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://goorder.in/use-cases/restaurant-billing</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://goorder.in/use-cases/digital-payments-restaurant</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://goorder.in/use-cases/kitchen-order-management</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://goorder.in/use-cases/self-service-kiosk</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://goorder.in/use-cases/restaurant-delivery</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://goorder.in/use-cases/event-catering</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://goorder.in/use-cases/multi-location-restaurant</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://goorder.in/use-cases/food-court-management</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://goorder.in/use-cases/hotel-room-dining</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://goorder.in/use-cases/college-canteen-ordering</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+
+  <!-- ══════════════════════════════════════════════════ -->
+  <!--  SECTION 11: INTEGRATIONS                         -->
+  <!--  Priority: 0.4                                    -->
+  <!-- ══════════════════════════════════════════════════ -->
+  <url><loc>https://goorder.in/integrations</loc><lastmod>2026-06-07</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://goorder.in/integrations/upi</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://goorder.in/integrations/google-pay</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://goorder.in/integrations/apple-pay</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://goorder.in/integrations/payment-gateway</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://goorder.in/integrations/razorpay</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://goorder.in/integrations/pos-software</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://goorder.in/integrations/accounting-software</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://goorder.in/integrations/zomato</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://goorder.in/integrations/swiggy</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://goorder.in/integrations/whatsapp-ordering</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://goorder.in/integrations/printers</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
+
+  <!-- ══════════════════════════════════════════════════ -->
+  <!--  SECTION 12: COMPARISON PAGES                     -->
+  <!--  Priority: 0.4                                    -->
+  <!-- ══════════════════════════════════════════════════ -->
+  <url><loc>https://goorder.in/compare</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://goorder.in/compare/qr-code-ordering-software</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://goorder.in/compare/best-restaurant-software</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://goorder.in/compare/restaurant-pos-systems</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://goorder.in/compare/digital-menu-providers</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://goorder.in/compare/restaurant-billing-software</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
+
+  <!-- ══════════════════════════════════════════════════ -->
+  <!--  SECTION 13: INDUSTRY PAGES                       -->
+  <!--  Priority: 0.4                                    -->
+  <!-- ══════════════════════════════════════════════════ -->
+  <url><loc>https://goorder.in/industry</loc><lastmod>2026-06-07</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://goorder.in/industry/food-beverage</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://goorder.in/industry/hospitality</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://goorder.in/industry/quick-service-restaurant</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://goorder.in/industry/food-tech</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://goorder.in/industry/delivery-aggregators</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
+
+  <!-- ══════════════════════════════════════════════════ -->
+  <!--  SECTION 14: CUSTOMER DINING PAGES (TEMPLATES)    -->
+  <!--  Priority: 0.3                                    -->
+  <!-- ══════════════════════════════════════════════════ -->
+  <url><loc>https://goorder.in/restaurant</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://goorder.in/menu</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://goorder.in/cart</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://goorder.in/checkout</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://goorder.in/location</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.3</priority></url>
+
+  <!-- ══════════════════════════════════════════════════ -->
+  <!--  SECTION 15: PARTNER &amp; AFFILIATE                   -->
+  <!--  Priority: 0.3                                    -->
+  <!-- ══════════════════════════════════════════════════ -->
+  <url><loc>https://goorder.in/partner</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://goorder.in/partner/delivery</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://goorder.in/affiliate</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.3</priority></url>
+
+  <!-- ══════════════════════════════════════════════════ -->
+  <!--  SECTION 16: CASE STUDIES                         -->
+  <!--  Priority: 0.4                                    -->
+  <!-- ══════════════════════════════════════════════════ -->
+  <url><loc>https://goorder.in/case-studies</loc><lastmod>2026-06-07</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://goorder.in/case-studies/restaurant-qr-success</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://goorder.in/case-studies/cafe-digital-transformation</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://goorder.in/case-studies/bar-ordering-system</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://goorder.in/case-studies/fast-food-automation</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://goorder.in/case-studies/hotel-dining-tech</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
+
+  <!-- ══════════════════════════════════════════════════ -->
+  <!--  SECTION 17: WEBINARS &amp; EVENTS                    -->
+  <!--  Priority: 0.3                                    -->
+  <!-- ══════════════════════════════════════════════════ -->
+  <url><loc>https://goorder.in/webinars</loc><lastmod>2026-06-07</lastmod><changefreq>weekly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://goorder.in/webinars/restaurant-tech</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://goorder.in/webinars/digital-ordering</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.3</priority></url>
+
+  <!-- ══════════════════════════════════════════════════ -->
+  <!--  SECTION 18: SUPPORT &amp; HELP                       -->
+  <!--  Priority: 0.3                                    -->
+  <!-- ══════════════════════════════════════════════════ -->
+  <url><loc>https://goorder.in/support</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://goorder.in/support/help-center</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://goorder.in/support/api-documentation</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://goorder.in/support/developer-api</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.3</priority></url>
+
+  <!-- ══════════════════════════════════════════════════ -->
+  <!--  SECTION 19: ACCESSIBILITY &amp; COMPLIANCE           -->
+  <!--  Priority: 0.2                                    -->
+  <!-- ══════════════════════════════════════════════════ -->
+  <url><loc>https://goorder.in/accessibility</loc><lastmod>2026-06-07</lastmod><changefreq>yearly</changefreq><priority>0.2</priority></url>
+  <url><loc>https://goorder.in/compliance</loc><lastmod>2026-06-07</lastmod><changefreq>yearly</changefreq><priority>0.2</priority></url>
+  <url><loc>https://goorder.in/security</loc><lastmod>2026-06-07</lastmod><changefreq>monthly</changefreq><priority>0.3</priority></url>
+
+  <!-- ══════════════════════════════════════════════════ -->
+  <!--  SECTION 20: WWW DOMAIN ENTRIES  (Canonical)      -->
+  <!--  These point to www.goorder.in with canonical     -->
+  <!--  links back to goorder.in to consolidate ranking. -->
+  <!-- ══════════════════════════════════════════════════ -->
+  <url>
+    <loc>https://www.goorder.in/</loc>
+    <xhtml:link rel="canonical" href="https://goorder.in/" />
+    <lastmod>2026-06-07</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.goorder.in/features</loc>
+    <xhtml:link rel="canonical" href="https://goorder.in/features" />
+    <lastmod>2026-06-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.goorder.in/pricing</loc>
+    <xhtml:link rel="canonical" href="https://goorder.in/pricing" />
+    <lastmod>2026-06-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.goorder.in/contact</loc>
+    <xhtml:link rel="canonical" href="https://goorder.in/contact" />
+    <lastmod>2026-06-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.goorder.in/features/qr-menu</loc>
+    <xhtml:link rel="canonical" href="https://goorder.in/features/qr-menu" />
+    <lastmod>2026-06-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.goorder.in/features/digital-menu</loc>
+    <xhtml:link rel="canonical" href="https://goorder.in/features/digital-menu" />
+    <lastmod>2026-06-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.goorder.in/features/billing-system</loc>
+    <xhtml:link rel="canonical" href="https://goorder.in/features/billing-system" />
+    <lastmod>2026-06-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.goorder.in/features/online-ordering</loc>
+    <xhtml:link rel="canonical" href="https://goorder.in/features/online-ordering" />
+    <lastmod>2026-06-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.goorder.in/features/pos-system</loc>
+    <xhtml:link rel="canonical" href="https://goorder.in/features/pos-system" />
+    <lastmod>2026-06-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.goorder.in/features/kitchen-display-system</loc>
+    <xhtml:link rel="canonical" href="https://goorder.in/features/kitchen-display-system" />
+    <lastmod>2026-06-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.goorder.in/solutions/restaurant</loc>
+    <xhtml:link rel="canonical" href="https://goorder.in/solutions/restaurant" />
+    <lastmod>2026-06-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.goorder.in/admin/register</loc>
+    <xhtml:link rel="canonical" href="https://goorder.in/admin/register" />
+    <lastmod>2026-06-07</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.goorder.in/admin/login</loc>
+    <xhtml:link rel="canonical" href="https://goorder.in/admin/login" />
+    <lastmod>2026-06-07</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://www.goorder.in/blog</loc>
+    <xhtml:link rel="canonical" href="https://goorder.in/blog" />
+    <lastmod>2026-06-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.goorder.in/offers</loc>
+    <xhtml:link rel="canonical" href="https://goorder.in/offers" />
+    <lastmod>2026-06-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://www.goorder.in/faq</loc>
+    <xhtml:link rel="canonical" href="https://goorder.in/faq" />
+    <lastmod>2026-06-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.4</priority>
+  </url>
+
+</urlset>

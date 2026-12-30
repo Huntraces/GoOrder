@@ -1,0 +1,566 @@
+// This is your Prisma schema file.
+// Learn more: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+// ─────────────────────────────────────────────
+//  Auth
+// ─────────────────────────────────────────────
+
+model User {
+  id                 Int        @id @default(autoincrement())
+  publicId           String     @unique @default(uuid())
+  email              String     @unique
+  name               String?
+  salt               String
+  passwordHash       String
+  restaurantSlug     String?
+  resetToken         String?    @unique
+  resetTokenExpires  DateTime?
+  createdAt          DateTime   @default(now())
+  updatedAt          DateTime   @updatedAt
+
+  restaurant         Restaurant? @relation(fields: [restaurantSlug], references: [slug])
+
+  @@map("users")
+}
+
+// ─────────────────────────────────────────────
+//  Restaurant
+// ─────────────────────────────────────────────
+
+model Restaurant {
+  slug          String    @id
+  name          String
+  category      String    @default("Premium Fine Dining")
+  taxRate       Float     @default(5)
+  serviceCharge Float     @default(20)
+  currency      String    @default("₹")
+  logo          String?
+  mobile        String?
+  upiId         String?
+  billTemplate  String    @default("{\"style\":\"classic\",\"colors\":{\"primary\":\"#1a1a2e\",\"accent\":\"#ffd700\",\"background\":\"#ffffff\",\"text\":\"#333333\"},\"header\":{\"showRestaurantName\":true,\"showAddress\":true,\"showPhone\":true},\"footer\":{\"showThankYou\":true,\"customText\":\"\"},\"font\":{\"family\":\"DM Sans\",\"size\":12},\"showTaxBreakdown\":true,\"showQRCode\":true,\"paperSize\":\"A4\"}")
+  isDemoMode    Boolean   @default(true)
+  isOpen        Boolean   @default(true)
+  staff         String    @default("[]")
+  waiterRequests String   @default("[]")
+  floorPlan     String?
+  createdAt     DateTime  @default(now())
+  updatedAt     DateTime  @updatedAt
+
+  owners        User[]
+  tables        Table[]
+  menuItems     MenuItem[]
+  orders        Order[]
+  executives    DeliveryExecutive[]
+
+  @@map("restaurants")
+}
+
+// ─────────────────────────────────────────────
+//  Tables
+// ─────────────────────────────────────────────
+
+model Table {
+  id             String     @id @default(cuid())
+  tableNumber    String
+  name           String
+  restaurantSlug String
+  x              Float      @default(0)
+  y              Float      @default(0)
+  width          Float      @default(80)
+  height         Float      @default(80)
+  shape          String     @default("rectangle") // "rectangle" or "circle"
+  tokenVersion   Int        @default(0)
+  createdAt      DateTime   @default(now())
+
+  restaurant     Restaurant @relation(fields: [restaurantSlug], references: [slug])
+  orders         Order[]
+
+  @@unique([tableNumber, restaurantSlug])
+  @@map("tables")
+}
+
+// ─────────────────────────────────────────────
+//  Menu
+// ─────────────────────────────────────────────
+
+model MenuItem {
+  id             Int        @id @default(autoincrement())
+  restaurantSlug String
+  name           String
+  description    String?
+  price          Float
+  category       String
+  isVeg          Boolean    @default(true)
+  image          String?
+  rating         Float      @default(5.0)
+  reviews        Int        @default(0)
+  isAvailable    Boolean    @default(true)
+  createdAt      DateTime   @default(now())
+  updatedAt      DateTime   @updatedAt
+
+  restaurant     Restaurant  @relation(fields: [restaurantSlug], references: [slug])
+  orderItems     OrderItem[]
+
+  @@map("menu_items")
+}
+
+// ─────────────────────────────────────────────
+//  Delivery Executive
+// ─────────────────────────────────────────────
+
+model DeliveryExecutive {
+  id             Int        @id @default(autoincrement())
+  name           String
+  phone          String
+  email          String?
+  passwordHash   String?
+  salt           String?
+  status         String     @default("offline") // 'available','busy','offline'
+  currentLat     Float?
+  currentLng     Float?
+  restaurantSlug String
+  isActive       Boolean    @default(true)
+  createdAt      DateTime   @default(now())
+  updatedAt      DateTime   @updatedAt
+
+  restaurant     Restaurant     @relation(fields: [restaurantSlug], references: [slug])
+  deliveries     Delivery[]
+
+  @@map("delivery_executives")
+}
+
+// ─────────────────────────────────────────────
+//  Delivery
+// ─────────────────────────────────────────────
+
+model Delivery {
+  id                   Int        @id @default(autoincrement())
+  orderId              String     @unique
+  executiveId          Int?
+  status               String     @default("pending") // 'pending','assigned','picked_up','in_transit','delivered','failed'
+  pickupTime           DateTime?
+  deliveredTime        DateTime?
+  deliveryAddress      String?
+  deliveryInstructions String?
+  customerLat          Float?
+  customerLng          Float?
+  createdAt            DateTime   @default(now())
+  updatedAt            DateTime   @updatedAt
+
+  order                Order              @relation(fields: [orderId], references: [id])
+  executive            DeliveryExecutive? @relation(fields: [executiveId], references: [id])
+
+  @@map("deliveries")
+}
+
+// ─────────────────────────────────────────────
+//  Orders
+// ─────────────────────────────────────────────
+
+model Order {
+  id                 String      @id @default(cuid())
+  restaurantSlug     String
+  tableId            String?
+  customerName       String?
+  customerPhone      String?
+  orderType          String      @default("dine-in") // 'dine-in','delivery','pickup'
+  deliveryAddress    String?
+  deliveryInstructions String?
+  subtotal           Float
+  tax                Float
+  serviceCharge      Float
+  deliveryFee        Float     @default(0)
+  discount           Float     @default(0)
+  total              Float
+  status             String      @default("PENDING")
+  createdAt          DateTime    @default(now())
+  updatedAt          DateTime    @updatedAt
+
+  restaurant         Restaurant  @relation(fields: [restaurantSlug], references: [slug])
+  table              Table?      @relation(fields: [tableId], references: [id])
+  items              OrderItem[]
+  delivery           Delivery?
+
+  @@map("orders")
+}
+
+model OrderItem {
+  id         Int      @id @default(autoincrement())
+  orderId    String
+  menuItemId Int
+  name       String
+  price      Float
+  quantity   Int
+  createdAt  DateTime @default(now())
+
+  order      Order    @relation(fields: [orderId], references: [id])
+  menuItem   MenuItem @relation(fields: [menuItemId], references: [id])
+
+  @@map("order_items")
+}
+
+// ─────────────────────────────────────────────
+//  Platform Owner Control Center (chef.goorder.in)
+// ─────────────────────────────────────────────
+
+model PlatformOwner {
+  id                 Int            @id @default(autoincrement())
+  email              String         @unique
+  passwordHash       String
+  mfaSecret          String?
+  isMfaEnabled       Boolean        @default(false)
+  backupCodes        String         @default("[]") // JSON string of single-use recovery codes
+  lastLoginAt        DateTime?
+  lastLoginIp        String?
+  failedAttempts     Int            @default(0)
+  lockUntil          DateTime?
+  createdAt          DateTime       @default(now())
+  updatedAt          DateTime       @updatedAt
+
+  sessions           OwnerSession[]
+
+  @@map("platform_owners")
+}
+
+model OwnerSession {
+  id               String        @id @default(uuid())
+  ownerId          Int
+  token            String        @unique
+  refreshToken     String        @unique
+  ipAddress        String?
+  userAgent        String?
+  browser          String?
+  os               String?
+  screenResolution String?
+  timezone         String?
+  deviceId         String?
+  revoked          Boolean       @default(false)
+  expiresAt        DateTime
+  lastActiveAt     DateTime      @default(now())
+  createdAt        DateTime      @default(now())
+  updatedAt        DateTime      @updatedAt
+
+  owner            PlatformOwner @relation(fields: [ownerId], references: [id], onDelete: Cascade)
+
+  @@map("owner_sessions")
+}
+
+model OwnerDevice {
+  id           Int      @id @default(autoincrement())
+  deviceId     String   @unique
+  deviceName   String
+  fingerprint  String   // hash of browser fingerprint
+  approved     Boolean  @default(false)
+  publicKey    String?  // WebAuthn public key
+  credentialId String?  // WebAuthn credential id
+  counter      Int      @default(0)
+  createdAt    DateTime @default(now())
+  lastUsedAt   DateTime @default(now())
+
+  @@map("owner_devices")
+}
+
+model PlatformAuditLog {
+  id             Int      @id @default(autoincrement())
+  action         String
+  category       String
+  level          String   @default("INFO") // 'INFO', 'WARN', 'ERROR', 'CRITICAL'
+  details        String   @default("{}") // JSON details
+  ownerId        Int?
+  sessionId      String?
+  ipAddress      String?
+  userAgent      String?
+  device         String?
+  browser        String?
+  os             String?
+  targetResource String?
+  beforeValue    String?
+  afterValue     String?
+  reason         String?
+  result         String   @default("SUCCESS") // 'SUCCESS', 'FAILED'
+  createdAt      DateTime @default(now())
+
+  @@map("platform_audit_logs")
+}
+
+model PlatformSettings {
+  id                     Int      @id @default(1)
+  platformName           String   @default("GoOrder SaaS Platform")
+  supportEmail           String   @default("support@goorder.in")
+  companyName            String   @default("GoOrder Technologies Inc.")
+  trialDays              Int      @default(14)
+  freeTrialDays          Int      @default(3)
+  gracePeriodDays        Int      @default(3)
+  isFreePlanEnabled      Boolean  @default(true)
+  isPaidTrialEnabled     Boolean  @default(true)
+  defaultPlan            String   @default("Premium Fine Dining")
+  retentionDays          Int      @default(30)
+  maintenanceMode        Boolean  @default(false)
+  maintenanceMsg         String   @default("GoOrder Platform undergoing scheduled maintenance.")
+  globalNotice           String?
+  smtpConfig             String   @default("{}")
+  isPaymentsFrozen       Boolean  @default(false)
+  isSubscriptionsFrozen  Boolean  @default(false)
+  allowedCountries       String   @default("[\"IN\"]")
+  isLocationCheckEnabled Boolean  @default(false)
+  updatedAt              DateTime @updatedAt
+
+  @@map("platform_settings")
+}
+
+model FeatureFlag {
+  id          Int      @id @default(autoincrement())
+  key         String   @unique
+  name        String
+  description String?
+  isEnabled   Boolean  @default(true)
+  category    String   @default("core")
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  @@map("feature_flags")
+}
+
+model PlatformSubscription {
+  id             Int       @id @default(autoincrement())
+  restaurantSlug String    @unique
+  planName       String    @default("Premium Fine Dining")
+  status         String    @default("ACTIVE") // 'ACTIVE', 'TRIAL', 'SUSPENDED', 'EXPIRED'
+  price          Float     @default(1499)
+  billingCycle   String    @default("monthly") // 'monthly', 'yearly'
+  startsAt       DateTime  @default(now())
+  endsAt         DateTime?
+  trialEndsAt    DateTime?
+  autoRenew      Boolean   @default(true)
+  createdAt      DateTime  @default(now())
+  updatedAt      DateTime  @updatedAt
+
+  @@map("platform_subscriptions")
+}
+
+model PlatformInvoice {
+  id             Int      @id @default(autoincrement())
+  invoiceNumber  String   @unique
+  restaurantSlug String
+  amount         Float
+  tax            Float    @default(0)
+  status         String   @default("PAID") // 'PAID', 'PENDING', 'FAILED', 'REFUNDED'
+  paymentMethod  String   @default("RAZORPAY")
+  paidAt         DateTime @default(now())
+  createdAt      DateTime @default(now())
+
+  @@map("platform_invoices")
+}
+
+model IpAllowlist {
+  id          Int      @id @default(autoincrement())
+  ipAddress   String   @unique
+  description String?
+  isAllowed   Boolean  @default(true)
+  createdAt   DateTime @default(now())
+
+  @@map("ip_allowlist")
+}
+
+model SystemAnnouncement {
+  id        Int       @id @default(autoincrement())
+  title     String
+  content   String
+  level     String    @default("info") // 'info', 'warning', 'critical'
+  isActive  Boolean   @default(true)
+  expiresAt DateTime?
+  createdAt DateTime  @default(now())
+
+  @@map("system_announcements")
+}
+
+// ─────────────────────────────────────────────
+//  Webhook Events (Phase 3)
+// ─────────────────────────────────────────────
+
+model WebhookEvent {
+  id             Int      @id @default(autoincrement())
+  eventId        String   @unique
+  eventType      String
+  payload        String   @default("{}")
+  status         String   @default("RECEIVED") // RECEIVED, PROCESSED, FAILED
+  razorpayOrderId String?
+  razorpayPaymentId String?
+  signature      String?
+  ipAddress      String?
+  processedAt    DateTime?
+  createdAt      DateTime @default(now())
+
+  @@map("webhook_events")
+}
+
+model IdempotencyKey {
+  id          String   @id
+  resource    String
+  operation   String
+  response    String   @default("{}")
+  statusCode  Int      @default(200)
+  expiresAt   DateTime
+  createdAt   DateTime @default(now())
+
+  @@map("idempotency_keys")
+}
+
+// ─────────────────────────────────────────────
+//  Billing & Subscription Engine (Phase 1)
+// ─────────────────────────────────────────────
+
+model BillingPlan {
+  id            Int            @id @default(autoincrement())
+  key           String         @unique
+  name          String
+  description   String?
+  priceMonthly  Float
+  priceAnnual   Float
+  features      String         @default("[]")
+  isActive      Boolean        @default(true)
+  sortOrder     Int            @default(0)
+  createdAt     DateTime       @default(now())
+  updatedAt     DateTime       @updatedAt
+
+  subscriptions Subscription[]
+
+  @@map("billing_plans")
+}
+
+model Subscription {
+  id                  Int                @id @default(autoincrement())
+  restaurantSlug      String             @unique
+  planId              Int
+  plan                BillingPlan        @relation(fields: [planId], references: [id])
+  status              String             @default("ACTIVE")
+  trialType           String             @default("NONE")
+  planType            String             @default("FREE")
+  billingCycle        String             @default("MONTHLY")
+  currentPeriodStart  DateTime           @default(now())
+  currentPeriodEnd    DateTime?
+  trialEndsAt         DateTime?
+  graceEndsAt         DateTime?
+  canceledAt          DateTime?
+  restrictedAt        DateTime?
+  scheduledDeletionAt DateTime?
+  deletedAt           DateTime?
+  restoredAt          DateTime?
+  archivedAt          DateTime?
+  autoRenew           Boolean            @default(true)
+  metadata            String             @default("{}")
+  upgradeHistory      String             @default("[]")
+  previousPlans       String             @default("[]")
+  pendingDowngradePlanId Int?
+  pendingDowngradeAt  DateTime?
+  ipAddress           String?
+  deviceFingerprint   String?
+  createdAt           DateTime           @default(now())
+  updatedAt           DateTime           @updatedAt
+
+  payments            PaymentTransaction[]
+  invoices            Invoice[]
+  events              SubscriptionEvent[]
+  reminders           ReminderLog[]
+
+  @@map("subscriptions")
+}
+
+model RestaurantFingerprint {
+  id                   Int      @id @default(autoincrement())
+  restaurantSlug       String   @unique
+  email                String?
+  phone                String?
+  gst                  String?
+  ipAddresses          String   @default("[]")
+  deviceFingerprints   String   @default("[]")
+  hasUsedFreeTrial     Boolean  @default(false)
+  hasUsedPaidTrial     Boolean  @default(false)
+  lastTrialType        String?
+  createdAt            DateTime @default(now())
+  updatedAt            DateTime @updatedAt
+
+  @@map("restaurant_fingerprints")
+}
+
+model ReminderLog {
+  id              Int      @id @default(autoincrement())
+  subscriptionId  Int
+  subscription    Subscription @relation(fields: [subscriptionId], references: [id])
+  reminderType    String
+  channel         String   @default("EMAIL")
+  sentAt          DateTime @default(now())
+  metadata        String   @default("{}")
+
+  @@map("reminder_logs")
+}
+
+model PaymentTransaction {
+  id                Int            @id @default(autoincrement())
+  subscriptionId    Int
+  subscription      Subscription   @relation(fields: [subscriptionId], references: [id])
+  razorpayOrderId   String?
+  razorpayPaymentId String?
+  razorpaySignature String?
+  amount            Float
+  currency          String         @default("INR")
+  status            String         @default("PENDING")
+  paymentState      String         @default("PENDING")
+  idempotencyKey    String?
+  invoiceId         String?
+  gatewayResponse   String         @default("{}")
+  errorMessage      String?
+  createdAt         DateTime       @default(now())
+  updatedAt         DateTime       @updatedAt
+
+  @@map("payment_transactions")
+}
+
+model Invoice {
+  id                 String     @id @default(cuid())
+  invoiceNumber      String     @unique
+  subscriptionId     Int
+  subscription       Subscription @relation(fields: [subscriptionId], references: [id])
+  restaurantSlug     String
+  planName           String?
+  billingCycle       String?
+  amount             Float
+  tax                Float      @default(0)
+  total              Float
+  status             String     @default("PENDING")
+  billingPeriodStart DateTime?
+  billingPeriodEnd   DateTime?
+  gst                String?
+  billingAddress     String?
+  paymentId          String?
+  razorpayOrderId    String?
+  razorpayPaymentId  String?
+  paidAt             DateTime?
+  paymentMethod      String?
+  notes              String?
+  pdfUrl             String?
+  createdAt          DateTime   @default(now())
+  updatedAt          DateTime   @updatedAt
+
+  @@map("invoices")
+}
+
+model SubscriptionEvent {
+  id              Int          @id @default(autoincrement())
+  subscriptionId  Int
+  subscription    Subscription @relation(fields: [subscriptionId], references: [id])
+  eventType       String
+  description     String?
+  metadata        String       @default("{}")
+  createdAt       DateTime     @default(now())
+
+  @@map("subscription_events")
+}

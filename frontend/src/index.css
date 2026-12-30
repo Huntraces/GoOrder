@@ -1,0 +1,293 @@
+@import "tailwindcss";
+@plugin "tailwindcss-animate";
+
+@theme {
+  --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", ui-serif, Georgia, serif;
+
+  --color-background: hsl(var(--background));
+  --color-foreground: hsl(var(--foreground));
+  --color-card: hsl(var(--card));
+  --color-card-foreground: hsl(var(--card-foreground));
+  --color-popover: hsl(var(--popover));
+  --color-popover-foreground: hsl(var(--popover-foreground));
+  --color-primary: hsl(var(--primary));
+  --color-primary-foreground: hsl(var(--primary-foreground));
+  --color-secondary: hsl(var(--secondary));
+  --color-secondary-foreground: hsl(var(--secondary-foreground));
+  --color-muted: hsl(var(--muted));
+  --color-muted-foreground: hsl(var(--muted-foreground));
+  --color-accent: hsl(var(--accent));
+  --color-accent-foreground: hsl(var(--accent-foreground));
+  --color-destructive: hsl(var(--destructive));
+  --color-destructive-foreground: hsl(var(--destructive-foreground));
+  --color-border: hsl(var(--border));
+  --color-input: hsl(var(--input));
+  --color-ring: hsl(var(--ring));
+  --radius-lg: var(--radius);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-sm: calc(var(--radius) - 4px);
+
+  --color-brand-50: #fff6f0;
+  --color-brand-100: #ffebe0;
+  --color-brand-200: #ffd3c0;
+  --color-brand-300: #ffb396;
+  --color-brand-400: #ff8b61;
+  --color-brand-500: #ff5e00;
+  --color-brand-600: #f04900;
+  --color-brand-700: #c83500;
+  --color-brand-800: #9f2d05;
+  --color-brand-900: #80270a;
+  --color-brand-950: #461102;
+}
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 240 10% 3.9%;
+    --card: 0 0% 100%;
+    --card-foreground: 240 10% 3.9%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 240 10% 3.9%;
+    --primary: 22 100% 50%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 240 4.8% 95.9%;
+    --secondary-foreground: 240 5.9% 10%;
+    --muted: 240 4.8% 95.9%;
+    --muted-foreground: 240 3.8% 46.1%;
+    --accent: 240 4.8% 95.9%;
+    --accent-foreground: 240 5.9% 10%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 240 5.9% 90%;
+    --input: 240 5.9% 90%;
+    --ring: 22 100% 50%;
+    --radius: 1.5rem;
+  }
+
+  [data-theme="dark"] {
+    --background: 226 70% 4%;
+    --foreground: 210 40% 98%;
+    --card: 226 60% 6%;
+    --card-foreground: 210 40% 98%;
+    --popover: 226 60% 5%;
+    --popover-foreground: 210 40% 98%;
+    --primary: 221 83% 53%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 226 50% 12%;
+    --secondary-foreground: 210 40% 98%;
+    --muted: 226 50% 10%;
+    --muted-foreground: 226 20% 65%;
+    --accent: 226 50% 12%;
+    --accent-foreground: 210 40% 98%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 226 40% 16%;
+    --input: 226 40% 16%;
+    --ring: 221 83% 53%;
+  }
+}
+
+/* Admin Theme CSS Variables — Premium Glassmorphism Terracotta Palette */
+:root,
+[data-theme="light"] {
+  --admin-bg: #f0e6db;
+  --admin-bg-alt: #faf3ec;
+  --admin-sidebar-bg: rgba(248,235,220,0.82);
+  --admin-sidebar-border: rgba(160,82,45,0.12);
+  --admin-header-bg: rgba(248,235,220,0.80);
+  --admin-header-border: rgba(160,82,45,0.12);
+  --admin-card-bg: rgba(255,248,240,0.90);
+  --admin-card-border: rgba(160,82,45,0.10);
+  --admin-card-shadow: 0 1px 3px rgba(100,50,20,0.05), 0 4px 16px rgba(100,50,20,0.04);
+  --admin-card-hover-shadow: 0 8px 32px rgba(140,60,20,0.10);
+  --admin-text-primary: rgba(55,25,8,0.95);
+  --admin-text-secondary: rgba(100,55,25,0.75);
+  --admin-text-muted: rgba(140,80,45,0.55);
+  --admin-text-inverse: #ffffff;
+  --admin-input-bg: rgba(255,248,240,0.95);
+  --admin-input-border: rgba(160,82,45,0.18);
+  --admin-divider: rgba(160,82,45,0.10);
+  --admin-glow: rgba(192,112,90,0.18);
+  --admin-stat-bg: rgba(192,112,90,0.10);
+  --admin-accent-soft: rgba(160,82,45,0.08);
+  --admin-accent: #8b3a20;
+  --admin-accent-light: #c0705a;
+}
+
+[data-theme="dark"] {
+  --admin-bg: #000000;
+  --admin-bg-alt: #0a0a0a;
+  --admin-sidebar-bg: rgba(0,0,0,0.85);
+  --admin-sidebar-border: rgba(255,255,255,0.06);
+  --admin-header-bg: rgba(0,0,0,0.85);
+  --admin-header-border: rgba(255,255,255,0.04);
+  --admin-card-bg: rgba(255,255,255,0.03);
+  --admin-card-border: rgba(255,255,255,0.04);
+  --admin-card-shadow: 0 8px 28px rgba(0,0,0,0.55);
+  --admin-card-hover-shadow: 0 14px 44px rgba(0,0,0,0.60);
+  --admin-text-primary: rgba(255,255,255,0.92);
+  --admin-text-secondary: rgba(255,255,255,0.60);
+  --admin-text-muted: rgba(255,255,255,0.30);
+  --admin-text-inverse: #ffffff;
+  --admin-input-bg: rgba(255,255,255,0.03);
+  --admin-input-border: rgba(255,255,255,0.08);
+  --admin-divider: rgba(255,255,255,0.04);
+  --admin-glow: rgba(255,255,255,0.02);
+  --admin-stat-bg: rgba(255,255,255,0.04);
+  --admin-accent-soft: rgba(255,255,255,0.03);
+  --admin-accent: #ffffff;
+  --admin-accent-light: #a0a0a0;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-sans;
+    font-feature-settings: "rlig" 1, "calt" 1;
+    background-color: #030303;
+  }
+  [data-theme="dark"] body,
+  body[data-theme="dark"] {
+    background-color: #000000;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif;
+  }
+}
+
+@layer utilities {
+  .glass {
+    @apply bg-white/5 backdrop-blur-md border border-white/5;
+  }
+  .glass-premium {
+    background: rgba(10, 10, 12, 0.75);
+    backdrop-filter: blur(24px) saturate(180%);
+    border: 1px solid rgba(255, 94, 0, 0.15);
+  }
+  [data-theme="dark"] .glass-premium {
+    border: 1px solid rgba(255,255,255,0.08);
+    background: rgba(255,255,255,0.02);
+  }
+  .glass-dark {
+    @apply bg-zinc-950/60 backdrop-blur-xl border border-white/5;
+  }
+  .text-gradient {
+    @apply bg-clip-text text-transparent bg-linear-to-r from-primary to-orange-400;
+  }
+  [data-theme="dark"] .text-gradient {
+    @apply bg-clip-text text-transparent bg-linear-to-r from-gray-200 to-white;
+  }
+  .text-gradient-premium {
+    background: linear-gradient(135deg, #ffffff 30%, #ffb396 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  .glow-primary {
+    @apply shadow-[0_0_35px_rgba(255,94,0,0.45)];
+  }
+  [data-theme="dark"] .glow-primary {
+    @apply shadow-[0_0_35px_rgba(255,255,255,0.15)];
+  }
+  .bg-premium-radial {
+    background: radial-gradient(circle at 50% 0%, rgba(255, 94, 0, 0.12) 0%, rgba(3, 3, 4, 1) 75%);
+  }
+  [data-theme="dark"] .bg-premium-radial {
+    background: radial-gradient(circle at 50% 0%, rgba(255,255,255,0.04) 0%, rgba(0,0,0,1) 75%);
+  }
+
+  /* Admin Theme Utilities */
+  .admin-card {
+    background: var(--admin-card-bg);
+    border: 1px solid var(--admin-card-border);
+    box-shadow: var(--admin-card-shadow);
+    border-radius: 1.25rem;
+    transition: box-shadow 0.25s ease, transform 0.25s ease;
+  }
+  .admin-card:hover {
+    box-shadow: var(--admin-card-hover-shadow);
+  }
+  .admin-btn-primary {
+    background: linear-gradient(135deg, #c0705a 0%, #8b3a20 100%);
+    color: #fff;
+    font-weight: 700;
+    border: none;
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+  [data-theme="dark"] .admin-btn-primary {
+    background: linear-gradient(135deg, #555555 0%, #222222 100%);
+  }
+  .admin-btn-primary:hover {
+    box-shadow: 0 4px 20px rgba(160,82,45,0.35);
+  }
+  [data-theme="dark"] .admin-btn-primary:hover {
+    box-shadow: 0 4px 20px rgba(255,255,255,0.10);
+  }
+  .admin-btn-primary:active {
+    transform: scale(0.97);
+  }
+  .admin-input {
+    background: var(--admin-input-bg);
+    border: 1px solid var(--admin-input-border);
+    border-radius: 0.75rem;
+    color: var(--admin-text-primary);
+    outline: none;
+    transition: border-color 0.2s ease;
+  }
+  .admin-input:focus {
+    border-color: #c0705a;
+    box-shadow: 0 0 0 3px rgba(160,82,45,0.14);
+  }
+  [data-theme="dark"] .admin-input:focus {
+    border-color: #aaaaaa;
+    box-shadow: 0 0 0 3px rgba(255,255,255,0.08);
+  }
+
+  /* Scrollbar Styles */
+  ::-webkit-scrollbar {
+    width: 5px;
+    height: 5px;
+  }
+  ::-webkit-scrollbar-track {
+    background: rgba(0, 0, 0, 0.08);
+  }
+  ::-webkit-scrollbar-thumb {
+    background: rgba(160,82,45,0.28);
+    border-radius: 99px;
+  }
+  [data-theme="dark"] ::-webkit-scrollbar-thumb {
+    background: rgba(255,255,255,0.15);
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: rgba(160,82,45,0.55);
+  }
+  [data-theme="dark"] ::-webkit-scrollbar-thumb:hover {
+    background: rgba(255,255,255,0.25);
+  }
+
+  /* ── Sidebar scroll: completely invisible scrollbar ── */
+  .sidebar-scroll {
+    scrollbar-width: none;          /* Firefox */
+    -ms-overflow-style: none;       /* IE / Edge */
+  }
+  .sidebar-scroll::-webkit-scrollbar {
+    display: none;                  /* Chrome / Safari / Opera */
+  }
+
+  /* Shimmer animation for premium gradient bars */
+  @keyframes shimmer {
+    0% { background-position: 200% 0; }
+    100% { background-position: -200% 0; }
+  }
+
+  .text-primary {
+    color: hsl(var(--primary)) !important;
+  }
+  .text-brand-500 {
+    color: var(--color-brand-500) !important;
+  }
+}

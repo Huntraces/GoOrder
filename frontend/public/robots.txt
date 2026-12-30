@@ -1,0 +1,16 @@
+User-agent: *
+Allow: /
+Allow: /features
+Allow: /pricing
+Allow: /contact
+Allow: /admin/login
+Allow: /admin/register
+Allow: /offers
+Disallow: /admin/
+Disallow: /partner/
+Disallow: /cart
+Disallow: /checkout
+Disallow: /profile/
+Disallow: /order-status/
+
+Sitemap: https://goorder.in/sitemap.xml

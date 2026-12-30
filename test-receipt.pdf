@@ -1,0 +1,53 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 1090 >>
+stream
+BT /F2 22 Tf 1 0 0 1 50 812 Tm (GoOrder) Tj ET
+BT /F2 11 Tf 1 0 0 1 50 797 Tm (Payment Receipt / Subscription Invoice - DinePro Plan - MONTHLY) Tj ET
+BT /F1 8 Tf 1 0 0 1 50 783 Tm (GoOrder Technologies Inc.  |  support@goorder.in) Tj ET
+BT /F2 9 Tf 1 0 0 1 330 812 Tm (INVOICE) Tj ET
+BT /F2 11 Tf 1 0 0 1 330 798 Tm (INV-12345678-9999) Tj ET
+BT /F2 9 Tf 1 0 0 1 50 738 Tm (BILLED TO) Tj ET
+BT /F2 11 Tf 1 0 0 1 50 722 Tm (Taj Mahal Restaurant) Tj ET
+BT /F1 9 Tf 1 0 0 1 50 708 Tm (Owner Name) Tj ET
+BT /F1 8 Tf 1 0 0 1 50 696 Tm (Email: owner@test.com) Tj ET
+BT /F1 8 Tf 1 0 0 1 50 684 Tm (Mobile: 9876543210) Tj ET
+BT /F1 8 Tf 1 0 0 1 50 600 Tm (Invoice Date) Tj ET
+BT /F2 9 Tf 1 0 0 1 210 600 Tm (31 Jul 2026, 06:00 pm) Tj ET
+BT /F1 8 Tf 1 0 0 1 50 586 Tm (Payment Date) Tj ET
+BT /F2 9 Tf 1 0 0 1 210 586 Tm (31 Jul 2026, 06:00 pm) Tj ET
+BT /F2 12 Tf 1 0 0 1 50 520 Tm (TOTAL) Tj ET
+BT /F2 12 Tf 1 0 0 1 380 520 Tm (Rs. 999.00) Tj ET
+BT /F1 8 Tf 1 0 0 1 50 56 Tm (GoOrder Technologies Inc.  |  support@goorder.in) Tj ET
+BT /F1 8 Tf 1 0 0 1 50 44 Tm (Thank you for choosing GoOrder!) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f
+0000000009 00000 n
+0000000058 00000 n
+0000000115 00000 n
+0000000251 00000 n
+0000000321 00000 n
+0000000396 00000 n
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+1538
+%%EOF
